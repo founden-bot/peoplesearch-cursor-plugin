@@ -1,0 +1,11 @@
+{
+  "name": "peoplesearch-im",
+  "description": "B2B people search and verified work emails in Cursor: describe who you need in plain English, get matching professionals with LinkedIn profiles, and find verified work emails for one person or a list of up to 25 in one call. Also verifies email deliverability and inspects company domains (tech stack, public contacts, open jobs, DNS and email security).",
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": ["people-search", "email-finder", "b2b", "lead-generation", "recruiting", "linkedin", "email-verification", "enrichment", "mcp"],
+  "author": { "name": "PeopleSearch.im", "email": "hello@peoplesearch.im" },
+  "homepage": "https://peoplesearch.im/mcp",
+  "repository": "https://github.com/founden-bot/peoplesearch-cursor-plugin",
+  "logo": "assets/logo.svg"
+}

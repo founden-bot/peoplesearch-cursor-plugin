@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "peoplesearch": {
+      "url": "https://peoplesearch.im/api/mcp"
+    }
+  }
+}
