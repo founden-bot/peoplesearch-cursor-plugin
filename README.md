@@ -30,7 +30,7 @@ If your setup cannot use OAuth, create an API key at [peoplesearch.im/developers
 
 ## Pricing
 
-Searches and previews are free within their limits. Revealing a profile and finding an email spend credits, and a lookup that finds nothing is refunded. Credits come in one-time packs from $5 that never expire, or a monthly plan; see [pricing](https://peoplesearch.im/pricing).
+Searches and previews are free within their limits. Revealing a profile and finding an email spend credits, and a lookup that finds nothing is refunded. Credits come in one-time packs from $5 that are valid for 12 months, or a monthly plan; see [pricing](https://peoplesearch.im/pricing).
 
 ## Example prompts
 
